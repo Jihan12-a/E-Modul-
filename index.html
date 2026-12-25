@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aku Bisa Merawat Diri</title>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body>
+<a class="skip" href="#isi" onclick="event.preventDefault();isi.focus()">Langsung ke isi</a>
+<header><a class="brand" href="#beranda">🫧 Aku Bisa Merawat Diri</a>
+<nav aria-label="Menu utama"><a href="#beranda">🏠 Beranda</a><a href="#materi">📚 Materi</a><a href="#aktivitas">🧩 Aktivitas</a><a href="#evaluasi">⭐ Evaluasi</a><a href="#profil">👤 Profil</a></nav></header>
+<div class="bar"><span id="progTxt"></span><progress id="prog" max="10" value="0" aria-label="Progres belajar"></progress></div>
+<div class="tools"><button id="play">🔊 Dengarkan</button><button id="again">🔁 Ulangi</button><button id="stop">⏹ Berhenti</button><button id="help">❓ Bantuan</button></div>
+<p id="note" role="status"></p>
+<main id="isi" tabindex="-1"></main>
+<footer><a href="#refleksi">Refleksi</a><a href="#rekap">Rekap nilai</a><a href="#sertifikat">Sertifikat</a><a href="#guru">Halaman guru</a><a href="#referensi">Referensi</a></footer>
+<script src="js/data.js"></script><script src="js/audio.js"></script><script src="js/quiz.js"></script><script src="js/app.js"></script>
+</body></html>
